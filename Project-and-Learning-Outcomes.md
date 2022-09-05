@@ -1,0 +1,12 @@
+### 8/15/2022 - 8/21/2022
+onboarding
+
+### 8/22/2022 - 8/28/2022
+Weekly meeting, Draft plan, Contact initial data sources, Begin looking at new research
+
+### 8/29/2022 - 9/4/2022
+Weekly meeting, Contact new data sources, GitHub training, Established contact with NPS Hydrologist, UA ML/Hydro Author, ADEQ, USGS and FOSCR
+Determined (likely) study location, Began Processing data for initial exploration (cleanup and merging files).
+
+### 9/5/2022 - 9/11/2022
+Migrated project plan and project to github.
