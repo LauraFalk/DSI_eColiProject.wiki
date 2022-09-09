@@ -9,4 +9,4 @@ Weekly meeting, Contact new data sources, GitHub training, Established contact w
 Determined (likely) study location, Began Processing data for initial exploration (cleanup and merging files).
 
 ### 9/5/2022 - 9/11/2022
-Migrated project plan and project to github. Performed data processing for the USGS flow file including time manipulation and null handling. Extremely overly complicated null handling.
+Migrated project plan and project to github. Performed data processing for the USGS flow file including time manipulation and null handling. Extremely overly complicated null handling. Performed data processing on the climate data and began visualization. Cleaned and attributed climate data.
