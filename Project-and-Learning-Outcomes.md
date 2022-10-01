@@ -18,4 +18,6 @@ Continued to find public data sources to increase the amount of environmental va
 Finished merging all predictors with the coliform data, including spatial data - distance from the Sonoita input.  Continued to clean up null values. Began working on understanding the Tousi python code and getting it to function to function in RStudio.
 
 ### 9/26/2022 - 10/2/2022
-Continued working on the Tousi code. Created classifiers (235 and 575 mpn). 
+Continued working on the Tousi code. Created classifiers (235 and 575 mpn). Continued to work towards understanding the Tousi python code. It functions, but only with the parameters given in the code for a single LR. The other LR comes up with similar (but unequal) values. I suspect it may be due to the difference in the accuracy levels of the reported hyperparameter tuners (ex. 11.301 vs 11.3). The code used to tune the hyperparameters was not given, so more investigation is required to determine how to continue with this data.
+
+#### 10/3/2022 - 10/10/2022
