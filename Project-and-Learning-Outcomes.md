@@ -20,5 +20,10 @@ Finished merging all predictors with the coliform data, including spatial data -
 ### 9/26/2022 - 10/2/2022
 Continued working on the Tousi code. Created classifiers (235 and 575 mpn). Continued to work towards understanding the Tousi python code. It functions, but only with the parameters given in the code for a single LR. The other LR comes up with similar (but unequal) values. I suspect it may be due to the difference in the accuracy levels of the reported hyperparameter tuners (ex. 11.301 vs 11.3). The code used to tune the hyperparameters was not given, so more investigation is required to determine how to continue with this data.
 
-#### 10/3/2022 - 10/10/2022
-Contacted Tousi and Duan to attempt to gain more insight into the code used for tuning the models. Contacted Roman-Palacios for project updates. Contacted DSI staff regarding hyperparameter tuning. Worked on learning the sklearn modules for the LR, RC and SVM modules. Modified SVM hyperparameter code to work with Tousi data. Cleaned up the commenting on the data processing R code. Began creating the python project for SKlearn modelling procedures.
+#### 10/3/2022 - 10/9/2022
+Contacted Tousi and Duan to attempt to gain more insight into the code used for tuning the models. Contacted Roman-Palacios for project updates. Contacted DSI staff regarding hyperparameter tuning. Worked on learning the sklearn modules for the LR, RC and SVM modules. Modified SVM hyperparameter code to work with Tousi data. Cleaned up the commenting on the data processing R code. Began creating the python project for SKlearn modelling procedures. 
+
+#### 10/10/2022 - 10/16/2022
+Met with Roman-Palacios to establish a continued advising plan. Received hyperparameter code from Tousi and began attempting to replicate their processes with limited values for hyperparameter processing on the 126 data. Note, hyperparameters should match the emailed values from Tousi rather than the ones published in the paper. Full code was not published by the author and is omitted from the repo (published piece of code is included with licensing information). 
+
+#### 10/17/2022 - 
