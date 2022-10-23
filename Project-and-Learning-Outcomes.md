@@ -26,4 +26,8 @@ Contacted Tousi and Duan to attempt to gain more insight into the code used for 
 #### 10/10/2022 - 10/16/2022
 Met with Roman-Palacios to establish a continued advising plan. Received hyperparameter code from Tousi and began attempting to replicate their processes with limited values for hyperparameter processing on the 126 data. Note, hyperparameters should match the emailed values from Tousi rather than the ones published in the paper. Full code was not published by the author and is omitted from the repo (published piece of code is included with licensing information). 
 
-#### 10/17/2022 - 
+#### 10/17/2022 - 10/23/2022
+Continued work on replicating the Tousi code and hyperparameter processing. Attempted to use a different method (SKlearn method) to achieve similar results from a different grid search technique but hit roadblocks with weighting parameters. Will continue work next week. 
+
+### 10/24/2022 - 
+Reorganized files and consolidated the Tousi replication. 
