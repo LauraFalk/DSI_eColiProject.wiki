@@ -29,5 +29,7 @@ Met with Roman-Palacios to establish a continued advising plan. Received hyperpa
 #### 10/17/2022 - 10/23/2022
 Continued work on replicating the Tousi code and hyperparameter processing. Attempted to use a different method (SKlearn method) to achieve similar results from a different grid search technique but hit roadblocks with weighting parameters. Will continue work next week. Discussed migrating project to Quarto.
 
-### 10/24/2022 - 
-Reorganized files and consolidated the Tousi replication. 
+### 10/24/2022 - 10/30/2022
+Reorganized files and consolidated the Tousi replication progress. Completed the Tousi replication and began using the Tousi code on the Santa Cruz 235 data. Continued to explore options for hyperparameter tuning.
+
+### 10/31/2022 - 
