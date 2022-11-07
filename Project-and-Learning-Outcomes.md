@@ -32,4 +32,7 @@ Continued work on replicating the Tousi code and hyperparameter processing. Atte
 ### 10/24/2022 - 10/30/2022
 Reorganized files and consolidated the Tousi replication progress. Completed the Tousi replication and began using the Tousi code on the Santa Cruz 235 data. Continued to explore options for hyperparameter tuning.
 
-### 10/31/2022 - 
+### 10/31/2022 - 11/6/2022
+Continued to attempt other models such as XGboost. Worked on determining the correct test and train set configuration to avoid overfitting the data.
+
+### 11/7/2022 - 
