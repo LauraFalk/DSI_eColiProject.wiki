@@ -35,4 +35,7 @@ Reorganized files and consolidated the Tousi replication progress. Completed the
 ### 10/31/2022 - 11/6/2022
 Continued to attempt other models such as XGboost. Worked on determining the correct test and train set configuration to avoid overfitting the data.
 
-### 11/7/2022 - 
+### 11/7/2022 - 11/13/2022
+Broke the models to look more into the questionably high accuracy. Transitioned to R for cross validating procedures and worked towards a 10-fold cross validation using SVM and XGB (the two models which significantly outperformed the others in last week's exploration). Continued to determine that XGboost continues to outperform other models, likely due to the model's ability to handle this itty bitty dataset.
+
+### 11/14/2022 - 11/20/2022
