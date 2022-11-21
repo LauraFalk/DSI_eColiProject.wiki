@@ -39,3 +39,7 @@ Continued to attempt other models such as XGboost. Worked on determining the cor
 Broke the models to look more into the questionably high accuracy. Transitioned to R for cross validating procedures and worked towards a 10-fold cross validation using SVM and XGB (the two models which significantly outperformed the others in last week's exploration). Continued to determine that XGboost continues to outperform other models, likely due to the model's ability to handle this itty bitty dataset.
 
 ### 11/14/2022 - 11/20/2022
+Continued to work towards optimizing the XGBoost model. Re-created original model to account for data publishing lag and untrustworthy values in precipitation. Turns out if you hit the weather station with a vehicle, the weather station doesn't work as well. Luckily temperature readings are collision-resistant. Also began looking into automation of variables for realtime prediction.
+
+### 11/21/2022 - 11/28/2022
+Began work on automation. New code will scrape most-recent environmental data from the internet. Location still needs to be determined. If user input is required, may have to use something like Shiny to allow for interactivity, but would prefer to be avoided due to NPS restrictions on use. 
