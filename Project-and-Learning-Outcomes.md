@@ -43,3 +43,6 @@ Continued to work towards optimizing the XGBoost model. Re-created original mode
 
 ### 11/21/2022 - 11/28/2022
 Began work on automation. New code will scrape most-recent environmental data from the internet. Location still needs to be determined. If user input is required, may have to use something like Shiny to allow for interactivity, but would prefer to be avoided due to NPS restrictions on use. 
+
+### 11/29/2022 - 12/5/2022
+Found that shiny may be the only current option for publishing the model. Continued to alter model and interactive shiny app. Goal is to have users open to realtime predictions, but able to pick another date to see both past predictions and past true values.
